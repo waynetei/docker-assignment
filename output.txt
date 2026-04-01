@@ -1,0 +1,15 @@
+Student Score Summary
+
+Number of students: 5
+Average math score: 86.40
+Average science score: 89.40
+Highest math score: 93
+Highest science score: 95
+
+Full data:
+   Name  Math  Science
+  Alice    88       91
+    Bob    76       85
+Charlie    93       89
+  Diana    85       95
+  Ethan    90       87
