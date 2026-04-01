@@ -1,26 +1,26 @@
-#Docker Assignment - CSV Data Summary App
+# Docker Assignment - CSV Data Summary App
 
-##Description
+## Description
 This application reads a CSV file containing student scores and uses the pandas library to calculate summary statistics. It prints the results to the terminal and also saves them to an output.txt file.
 
-##Dependency used
-    -pandas
+## Dependency used
+    - pandas
 
-##Files included
+## Files included
 -main.py
 -requirements.txt
 -data.csv
--Dockerfiles
+-Dockerfile
 -README.md
 -output.txt
 
-##How to build the Docker Image
+## How to build the Docker Image
 docker build -t csv-summary-app
 
-##How to run the Docker container
+## How to run the Docker container
 docker run --name csv-summary-container csv-summary-app
 
-##Expected output
+## Expected output
 The program will display:
 -number of students
 -average math score
